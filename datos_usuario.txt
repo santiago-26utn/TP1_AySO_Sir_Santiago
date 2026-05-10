@@ -1,1 +1,2 @@
 Usuario=vagrant
+model name	: Intel(R) Celeron(R) CPU  J3060  @ 1.60GHz
