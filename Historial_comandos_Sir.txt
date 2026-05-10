@@ -1,0 +1,96 @@
+ssh-keygen -t ed25519
+cat $HOME/.ssh/*.pub
+cd
+mkdir repogit
+git clone git@github.com:santiago-26utn/TP1_AySO_Sir_Santiago.git
+cd repogit
+mkdir -p $HOME/repogit && cd $HOME
+git$ mkdir -p $HOME/repogit && cd $HOME
+vagrant@ubuntu-focal:~$
+repogit$ mkdir -p $HOME/repogit && cd $HOME
+exit
+ssh-keygen -t ed25519
+cat $HOME/ssh/*.pub
+cat $HOME/ .ssh/*.pub
+cd
+mkdir repogit
+cd repogit
+ls
+ls -la
+cd repogit
+rm repogit
+rm -rf repo*
+ls -la
+rm -f repogit
+mkdir repogit
+cd repogit
+rm -rf repogit
+cd
+rm -rf repogit
+mkdir repogit
+rm -rf repogit
+exit
+ssh-keygen -t ed25519
+cat $HOME/.ssh/*.pub
+cd
+mkdir repogit
+cd repogit
+git clone git@github.com:santiago-26utn/TP1_AySO_Sir_Santiago.git
+cd TP1_AySO_Sir_Santiago/
+pwd
+ls -l
+cat /etc/os-release
+greep HOME_URL/etcos-release
+man grep
+greep HOME_URL/etcos-release
+grep HOME_URL/etcos-release
+exitvagrant halt
+exit
+xiti
+ssh-keygen -t ed25519
+cat $HOME/.ssh/*.pub
+cd
+mkdir repogit
+rm -rf repogit
+mkdir repogit
+cd repogit
+git clone git@github.com:santiago-26utn/TP1_AySO_Sir_Santiago.git
+cd TP1_AySO_Sir_Santiago/
+pwd
+ls -l
+cat /etc/os-release
+man grep
+grep HOME_URL /etc/os-release
+grep home_url /etc/os-release
+grep -i Home_url /etc/os-release
+grep -i Home_url /etc/os-r
+grep -i Home_url /etc/os-release > datos_url.ttxt
+whoami
+echo "Usuario=$(whoami)" > datos_usuario.txt
+git add .
+git config --global user.email "nahir3507@gmail.com"
+git commit -m "ADD: agregado 1er ejercicio sobre datos_usuarios.txt
+"
+git status
+git push
+grep
+grep "model name" /proc/cpuinfo | head -n1 >> datos_usuario.txt
+git add datos_usuario.txt
+git commit -m "feat: Añadiendo informacion de CPU"
+cat <<EOF >> README.md
+Alumno: Santiago-Sir
+Division: 114
+Turno: Turno mañana
+EOF
+
+git add README.md datos_usuarios.txt
+git add README.md datos_usuario.txt
+git commit -m "ADD: Añadiendo Readme y datos de usuario"
+git push
+mkdir -p materia1/{uni1,uni2,uni3} materia2/{uni1,uni2,uni3}
+tree
+sudo apt install tree
+tree
+sudo apt update
+tree
+history -a
